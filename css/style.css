@@ -104,6 +104,7 @@ figure {
     position: relative;
     max-width: 295px;
     margin: 2% auto;
+    box-shadow: 4px 4px black;
 }
 
 figcaption {
@@ -255,4 +256,5 @@ footer {
         color: #000;
     }
     
+
 }
